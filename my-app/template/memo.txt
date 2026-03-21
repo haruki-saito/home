@@ -1,0 +1,7 @@
+Ctrl + Shift + P
+
+Spring Initializr: Create a Maven Project
+↑をペースト
+
+起動コマンド
+.\start.ps1
